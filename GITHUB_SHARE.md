@@ -176,8 +176,8 @@ If I join Concord AI, I'd love to explore:
 
 ## 🔗 Links
 
-- **This Demo**: https://github.com/roxy1102/demo-concord-mcp
-- **Concord MCP**: https://github.com/get-concord-ai/concord-mcp
+- **This Demo**: https://github.com/roxy1102/test-Concord-MCP-
+- **Concord MCP**: https://github.com/get-concord-ai/concord-mcp ⭐ (starred!)
 - **Website**: https://getconcord.ai/
 - **My GitHub**: https://github.com/roxy1102
 
