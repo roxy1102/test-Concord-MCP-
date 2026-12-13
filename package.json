@@ -8,7 +8,11 @@
     "test": "echo \"Tests à venir\" && exit 0"
   },
   "keywords": ["concord", "mcp", "multi-agent", "ai-coding"],
-  "author": "Rokheya",
+  "author": "Rokheya Hane <https://github.com/roxy1102>",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/roxy1102/demo-concord-mcp.git"
+  },
   "dependencies": {}
 }

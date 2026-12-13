@@ -114,7 +114,7 @@ Concord est maintenant intégré à Kiro ! Voici comment je l'utilise :
 
 ## 👨‍💻 Auteur
 
-**Rokheya** - Projet de démonstration pour Concord AI
+**Rokheya Hane** ([@roxy1102](https://github.com/roxy1102)) - Projet de démonstration pour Concord AI
 
 ## 📄 Licence
 
@@ -123,3 +123,5 @@ MIT
 ---
 
 **Note** : Ce projet a été créé dans le cadre d'une candidature pour le poste de Entry-Level Full Stack Developer chez Concord AI.
+
+**⭐ Si ce projet vous est utile, n'oubliez pas de star le repo officiel [Concord MCP](https://github.com/get-concord-ai/concord-mcp) !**
