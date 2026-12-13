@@ -1,18 +1,18 @@
-# 🤝 Démonstration Concord MCP
+#  Démonstration Concord MCP
 
 Une démonstration pratique de **Concord MCP** - la couche de communication et coordination pour agents de codage IA.
 
-## 📋 À propos de ce projet
+##  À propos de ce projet
 
 Ce projet démontre comment plusieurs agents IA peuvent collaborer sur le même code source en utilisant Concord MCP pour :
 
-- 🔍 **Découvrir** d'autres agents travaillant dans le même dépôt
-- 💬 **Communiquer** directement entre agents (Claude Code ↔ Codex ↔ Kiro ↔ etc.)
-- 🚫 **Éviter les conflits** en détectant les fichiers déjà réclamés avant modification
-- 📦 **Partager le contexte** et les décisions entre sessions
-- 🤝 **Transférer des tâches** avec preuve et contexte complet
+-  **Découvrir** d'autres agents travaillant dans le même dépôt
+-  **Communiquer** directement entre agents (Claude Code ↔ Codex ↔ Kiro ↔ etc.)
+-  **Éviter les conflits** en détectant les fichiers déjà réclamés avant modification
+-  **Partager le contexte** et les décisions entre sessions
+-  **Transférer des tâches** avec preuve et contexte complet
 
-## 🚀 Installation
+##  Installation
 
 ```bash
 # Installer Concord MCP globalement
@@ -25,7 +25,7 @@ concord setup
 # Redémarrer vos clients IA
 ```
 
-## 🎯 Fonctionnalités démontrées
+##  Fonctionnalités démontrées
 
 ### 1. Coordination Multi-Agents
 - Plusieurs agents peuvent travailler simultanément
@@ -46,7 +46,7 @@ Agent 2 → Agent 1: "Je peux prendre src/api.js à la place?"
 Agent 1 → Agent 2: "Oui, je garde app.js et j'utiliserai ton contrat API"
 ```
 
-## 📂 Structure du projet
+##  Structure du projet
 
 ```
 demo-concord-mcp/
@@ -63,7 +63,7 @@ demo-concord-mcp/
 └── package.json
 ```
 
-## 🛠️ Commandes Concord utiles
+##  Commandes Concord utiles
 
 ```bash
 # Voir qui travaille sur quoi
@@ -85,7 +85,7 @@ concord check src/file.js
 concord watch
 ```
 
-## 🔧 Utilisation avec Kiro (cet agent)
+##  Utilisation avec Kiro (cet agent)
 
 Concord est maintenant intégré à Kiro ! Voici comment je l'utilise :
 
@@ -94,7 +94,7 @@ Concord est maintenant intégré à Kiro ! Voici comment je l'utilise :
 3. **Pour collaborer** : Je peux envoyer/recevoir des messages d'autres agents
 4. **À la fin** : J'appelle `finish_work` avec les résultats et tests
 
-## 🌟 Agents compatibles
+##  Agents compatibles
 
 - ✅ Claude Code
 - ✅ Codex  
@@ -106,17 +106,17 @@ Concord est maintenant intégré à Kiro ! Voici comment je l'utilise :
 - ✅ Goose
 - ✅ Et bien d'autres...
 
-## 📚 Ressources
+##  Ressources
 
 - 🔗 [Repository GitHub](https://github.com/get-concord-ai/concord-mcp)
 - 🌐 [Site officiel](https://getconcord.ai/)
 - 📖 [Documentation complète](https://github.com/get-concord-ai/concord-mcp/blob/main/README.md)
 
-## 👨‍💻 Auteur
+##  Auteur
 
 **Rokheya Hane** ([@roxy1102](https://github.com/roxy1102)) - Projet de démonstration pour Concord AI
 
-## 📄 Licence
+##  Licence
 
 MIT
 
