@@ -1,0 +1,14 @@
+{
+  "name": "demo-concord-mcp",
+  "version": "1.0.0",
+  "description": "Démonstration de Concord MCP - coordination multi-agents pour le développement IA",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Tests à venir\" && exit 0"
+  },
+  "keywords": ["concord", "mcp", "multi-agent", "ai-coding"],
+  "author": "Rokheya",
+  "license": "MIT",
+  "dependencies": {}
+}
